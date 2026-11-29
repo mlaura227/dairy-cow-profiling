@@ -1,0 +1,57 @@
+data/
+notes/
+PCA_initial_analysis/
+
+
+# Python gyorsítótár
+__pycache__/
+*.py[cod]
+
+# Virtuális környezetek
+.venv/
+venv/
+env/
+
+# Jupyter gyorsítótár
+.ipynb_checkpoints/
+
+# Helyi fejlesztői beállítások
+.vscode/
+.idea/
+
+# Környezeti változók és titkos adatok
+.env
+.env.*
+!.env.example
+
+# Bizalmas kutatási adatok
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Generált kutatási eredmények
+artifacts/*
+!artifacts/**/
+!artifacts/**/.gitkeep
+
+# Modellállományok
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# Adatállományok
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.zip
+
+# Futtatási naplók
+*.log
+
+# Operációs rendszer fájljai
+.DS_Store
+Thumbs.db
