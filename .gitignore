@@ -1,6 +1,7 @@
+# Érzékeny adatok szűrése
 data/
 notes/
-PCA_initial_analysis/
+PCA_initial_analysis/pca_outputs/
 
 
 # Python gyorsítótár
